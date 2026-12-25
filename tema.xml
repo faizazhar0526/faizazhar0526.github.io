@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="latar">#0f1217</color>
+  <style name="Mimbar" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/latar</item>
+    <item name="android:colorPrimary">#0b4f8a</item>
+    <item name="android:colorAccent">#0b4f8a</item>
+    <item name="android:statusBarColor">#0d4272</item>
+    <item name="android:navigationBarColor">#0f1217</item>
+  </style>
+</resources>

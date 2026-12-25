@@ -1,0 +1,29 @@
+MIMBAR 1.0 - Panduan pelaburan patuh syariah (BM / English)
+
+ANDROID
+1. Hantar Mimbar.apk ke telefon (WhatsApp, Google Drive atau kabel USB) dan buka fail itu.
+2. Jika diminta, benarkan "Pasang aplikasi tidak dikenali" untuk aplikasi yang membuka fail.
+3. Tekan Pasang. Play Protect mungkin memberi amaran kerana aplikasi ini bukan daripada Play Store.
+Perlu Android 7.0 ke atas, dengan "Android System WebView" yang dikemas kini.
+
+IPHONE
+Apple tidak membenarkan pemasangan fail seperti APK. Gunakan folder web/:
+1. Muat naik kandungan folder web/ ke hos HTTPS percuma, contohnya GitHub Pages atau Netlify.
+2. Buka alamat itu dalam Safari, tekan Kongsi, kemudian "Tambah ke Skrin Utama".
+Selepas dibuka sekali, apps berfungsi tanpa internet. Cara ini juga boleh digunakan pada Android (Chrome).
+
+KEMAS KINI DATA
+- web/data.js     senarai SC, sejarah status dan angka kewangan
+- web/model.js    skor, simulasi, profil risiko dan bajet
+- web/tathir.js   kiraan penyucian
+- web/app.js dan web/index.html   paparan dan teks dua bahasa
+Selepas mengubah fail web/ yang sudah dihoskan, tukar nilai V dalam web/sw.js supaya telefon mengambil versi baharu.
+
+BINA SEMULA APK
+Naikkan android:versionCode dalam android/AndroidManifest.xml, kemudian jalankan android/bina.sh (Ubuntu/Debian; pakej yang perlu ada di dalam fail itu).
+
+KUNCI
+Folder kunci/ ialah tandatangan digital aplikasi. Tanpa kunci yang sama, versi baharu tidak boleh menggantikan versi lama.
+Simpan salinannya, dan JANGAN muat naik folder ini ke GitHub awam.
+
+Bahan pendidikan, bukan nasihat pelaburan atau fatwa. Fon Literata dan Amiri: SIL Open Font License.
